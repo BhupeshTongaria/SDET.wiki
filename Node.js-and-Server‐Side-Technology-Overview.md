@@ -1,6 +1,6 @@
 
 ## What is Node.js? https://nodejs.org/en
-Node.js is a runtime environment that allows you to run JavaScript on the server. It’s designed for building scalable, fast, and event-driven applications, making it a popular choice for modern web development.
+Node.js is a runtime environment that allows you to run JavaScript on the server. It’s designed for building scalable, fast, and event-driven applications, making it a popular choice for modern web development. It uses V8 Engine.
 
 ### Key Features of Node.js
 - **Non-blocking I/O:** Handles multiple requests simultaneously, making it fast and efficient.
@@ -47,3 +47,16 @@ Since you're learning Node.js, focus on its strengths and practical applications
 - **npm:** A package manager for JavaScript libraries.
 - The "Node" in Node.js refers to a single point or "node" in a network, emphasizing its role as a server-side platform. It signifies that Node.js is designed to handle requests, processing, and responses in a network environment. Essentially, Node.js allows you to run JavaScript code on a server, making it a node in the larger network where web applications and services interact.
 
+
+
+### V8 Engine (Google's JavaScript Engine) - Summary
+
+**V8** is an open-source JavaScript engine developed by **Google**. It compiles JavaScript directly into machine code for fast execution. V8 powers **Google Chrome** and **Node.js**, offering high performance through techniques like **just-in-time (JIT) compilation** and efficient **garbage collection**.
+
+### Key Features:
+- Fast execution via machine code compilation.
+- Powers Chrome and Node.js.
+- Supports garbage collection and memory management.
+
+GitHub Repo:  
+[**[V8 GitHub](https://github.com/v8/v8)**](https://github.com/v8/v8)

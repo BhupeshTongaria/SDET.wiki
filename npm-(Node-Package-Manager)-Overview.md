@@ -46,3 +46,6 @@ Since you're learning Node.js, npm will be an essential tool in your development
 - **Dependency:** A package or library that your project relies on.  
 - **Package.json:** A configuration file that stores information about your project's dependencies and scripts.  
 - **CLI (Command-Line Interface):** A tool for interacting with npm and managing packages.
+
+
+![image](https://github.com/user-attachments/assets/09ab5b0e-ee77-40cc-9107-8164864bf6de)
